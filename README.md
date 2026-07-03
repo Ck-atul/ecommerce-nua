@@ -2,7 +2,7 @@
 
 A responsive, high-performance mini e-commerce application built with React 19, TypeScript, Vite, and SCSS Modules. 
 
-**Live Demo URL:** `[Insert Vercel/Netlify URL Here]`
+**Live Demo URL:** https://ecommerce-nua.vercel.app/
 
 ## Deliverables Checklist
 - [x] Product Listing Page & Product Detail Page
